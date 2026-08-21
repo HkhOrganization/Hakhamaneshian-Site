@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>هخامنشیان | صفحه اصلی</title>
+
+    <style>
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #0d0b08;
+            background-image: url("BACK.jpg");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: white;
+            font-family: Georgia, serif;
+            text-align: center;
+            margin: 0;
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+
+            background: radial-gradient(
+                ellipse at center,
+                rgba(0, 0, 0, 0.40) 0%,
+                rgba(0, 0, 0, 0.50) 30%,
+                rgba(0, 0, 0, 0.80) 65%,
+                rgba(0, 0, 0, 1) 100%
+            );
+
+            z-index: -1;
+        }
+
+        nav {
+            background: rgba(25, 15, 5, 0.95);
+            padding: 20px;
+            border-bottom: 2px solid #d4af37;
+
+            box-shadow:
+                0 4px 20px rgba(0, 0, 0, 0.7);
+
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        nav a {
+            color: #e6c35c;
+            text-decoration: none;
+            margin: 20px;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: white;
+
+            text-shadow:
+                0 0 5px gold,
+                0 0 15px gold;
+        }
+
+        .main-content {
+            padding-top: 100px;
+            min-height: 70vh;
+            position: relative;
+        }
+
+        h1 {
+            color: #f5d76e;
+            font-size: 55px;
+
+            text-shadow:
+                0 0 5px #8f6b00,
+                0 0 15px #d4af37,
+                0 0 30px rgba(255, 215, 0, 0.7);
+        }
+
+        .gold-line {
+            width: 180px;
+            height: 3px;
+            background: #d4af37;
+            margin: 20px auto;
+
+            box-shadow:
+                0 0 5px #d4af37,
+                0 0 15px rgba(255, 215, 0, 0.7);
+        }
+
+        .subtitle {
+            font-size: 20px;
+            color: #e5d7a0;
+
+            text-shadow:
+                0 2px 5px black;
+        }
+
+        .scroll-down {
+            position: absolute;
+            bottom: 30px;
+            left: 50%;
+
+            transform: translateX(-50%);
+
+            color: #d4af37;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+
+            text-shadow:
+                0 0 8px rgba(212, 175, 55, 0.8);
+
+            animation: scrollMove 1.5s infinite;
+        }
+
+        .scroll-arrow {
+            display: block;
+            font-size: 60px;
+            line-height: 50px;
+            margin-top: 5px;
+        }
+
+        @keyframes scrollMove {
+
+            0% {
+                transform: translateX(-50%) translateY(0);
+            }
+
+            50% {
+                transform: translateX(-50%) translateY(12px);
+            }
+
+            100% {
+                transform: translateX(-50%) translateY(0);
+            }
+
+        }
+
+        .information {
+            padding: 80px 30px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .information h2 {
+            color: #f5d76e;
+            font-size: 40px;
+
+            text-shadow:
+                0 0 10px rgba(212, 175, 55, 0.7);
+
+            margin-bottom: 50px;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .card {
+            width: 220px;
+            min-height: 150px;
+            padding: 25px;
+
+            background: rgba(25, 15, 5, 0.85);
+
+            border: 1px solid rgba(212, 175, 55, 0.5);
+
+            border-radius: 10px;
+
+            box-shadow:
+                0 0 15px rgba(0, 0, 0, 0.7);
+
+            transition: 0.4s;
+
+            animation: appear 1s ease forwards;
+        }
+
+        @keyframes appear {
+
+            from {
+                opacity: 0;
+                transform: translateY(80px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+
+            border-color: #d4af37;
+
+            box-shadow:
+                0 0 20px rgba(212, 175, 55, 0.4);
+        }
+
+        .card h3 {
+            color: #d4af37;
+            font-size: 24px;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: #eee;
+            font-size: 18px;
+            line-height: 1.7;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <nav>
+
+        <a href="main.html">خانه</a>
+
+        <a href="#">درباره ما</a>
+
+        <a href="territories.html">قلمروها</a>
+
+        <a href="#">اخبار</a>
+
+        <a href="#">قوانین</a>
+
+    </nav>
+
+    <section class="main-content">
+
+        <h1>
+            سازمان هخامنشیان
+        </h1>
+
+        <div class="gold-line"></div>
+
+        <p class="subtitle">
+            وب‌سایت رسمی سازمان هخامنشیان
+        </p>
+
+        <p>
+            برای مشاهده مشخصات سازمان به پایین صفحه بروید
+        </p>
+
+        <a href="#information" class="scroll-down">
+
+            اسکرول کنید
+
+            <span class="scroll-arrow">
+                ↓
+            </span>
+
+        </a>
+
+    </section>
+
+    <section class="information" id="information">
+
+        <h2>
+            مشخصات سازمان
+        </h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <h3>سال تأسیس</h3>
+
+                <p>
+                    ۱۴۰۳
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>پلات‌های نظامی</h3>
+
+                <p>
+                    ۱۲ پلات نظامی
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>قلمرو</h3>
+
+                <p>
+                    قلمرو هخامنشیان
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>وضعیت</h3>
+
+                <p>
+                    فعال
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</body>
+
+</html>

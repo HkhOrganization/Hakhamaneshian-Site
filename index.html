@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>هخامنشیان | وب‌سایت رسمی</title>
+
+    <style>
+
+        body {
+            background-color: #0d0b08;
+            background-image: url("BACK.jpg");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+
+            color: white;
+            font-family: Georgia, serif;
+            text-align: center;
+            margin: 0;
+        }
+
+
+        /* تیرگی اطراف تصویر */
+
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+
+            background: radial-gradient(
+                ellipse at center,
+                rgba(0, 0, 0, 0.40) 0%,
+                rgba(0, 0, 0, 0.50) 30%,
+                rgba(0, 0, 0, 0.80) 65%,
+                rgba(0, 0, 0, 1) 100%
+            );
+
+            z-index: -1;
+        }
+
+
+        /* بخش اصلی */
+
+        .hero {
+            margin-top: 180px;
+        }
+
+
+        /* متن خوش آمدگویی */
+
+        .welcome {
+            color: #e6c35c;
+
+            font-size: 28px;
+
+            letter-spacing: 5px;
+
+            font-weight: bold;
+
+            text-transform: uppercase;
+
+            text-shadow:
+                0 0 5px #8f6b00,
+                0 0 15px #d4af37,
+                0 0 30px rgba(255, 215, 0, 0.8);
+
+            margin-bottom: 25px;
+        }
+
+
+        /* عنوان هخامنشیان */
+
+        h1 {
+            color: #f5d76e;
+
+            font-size: 65px;
+
+            margin: 0 0 15px 0;
+
+            text-shadow:
+                0 0 5px #8f6b00,
+                0 0 15px #d4af37,
+                0 0 30px rgba(255, 215, 0, 0.7);
+        }
+
+
+        /* خط طلایی */
+
+        .gold-line {
+            width: 180px;
+            height: 3px;
+
+            background: #d4af37;
+
+            margin: 20px auto;
+
+            box-shadow:
+                0 0 5px #d4af37,
+                0 0 15px rgba(255, 215, 0, 0.7);
+        }
+
+
+        /* متن معرفی */
+
+        .subtitle {
+            color: #e5d7a0;
+
+            font-size: 22px;
+
+            text-shadow:
+                0 2px 5px black;
+        }
+
+
+        /* دکمه ورود */
+
+        .enter-button {
+            display: inline-block;
+
+            margin-top: 30px;
+
+            padding: 15px 45px;
+
+            color: #17100a;
+
+            background: #d4af37;
+
+            text-decoration: none;
+
+            font-size: 20px;
+
+            font-weight: bold;
+
+            border: 2px solid #f5d76e;
+
+            border-radius: 5px;
+
+            box-shadow:
+                0 0 10px rgba(212, 175, 55, 0.6),
+                0 0 25px rgba(212, 175, 55, 0.3);
+
+            transition: 0.3s;
+        }
+
+
+        /* افکت دکمه */
+
+        .enter-button:hover {
+            background: #f5d76e;
+
+            color: black;
+
+            transform: scale(1.05);
+
+            box-shadow:
+                0 0 15px gold,
+                0 0 35px rgba(255, 215, 0, 0.7);
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <div class="hero">
+
+
+        <div class="welcome">
+            WELCOME TO THE SITE OF ACHAEMENIDS ORGANIZATION
+        </div>
+
+
+        <h1>
+            هخامنشیان
+        </h1>
+
+
+        <div class="gold-line"></div>
+
+
+        <p class="subtitle">
+            وب‌سایت رسمی سازمان هخامنشیان
+        </p>
+
+
+        <a href="main.html" class="enter-button">
+            ورود به سایت
+        </a>
+
+
+    </div>
+
+
+</body>
+
+</html>
